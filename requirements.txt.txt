@@ -1,0 +1,10 @@
+tabpfn>=2.0.0
+scikit-learn>=1.4.0
+pandas>=2.1.0
+numpy>=1.26.0
+langgraph>=0.2.0
+langchain-openai>=0.2.0
+langchain-core>=0.3.0
+streamlit>=1.38.0
+plotly>=5.20.0
+pydantic>=2.7.0
