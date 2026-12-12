@@ -1,0 +1,16 @@
+patient_id,payer_plan,age,diagnosis_code,prescriber_specialty,formulary_tier,prior_step_therapies_tried,biomarker_severity_score,days_since_diagnosis,estimated_monthly_copay_usd,has_chart_notes_attached
+COM_1000,Commercial,78,L20.9_Atopic_Dermatitis,Gastroenterology,Tier_5_Specialty,1,6.4,721,839.31,1
+COM_1001,Commercial,58,J45.50_Severe_Asthma,Rheumatology,Tier_5_Specialty,0,6.7,19,496.56,1
+COM_1002,Commercial,61,J45.50_Severe_Asthma,Pulmonology,Tier_4_NonPreferred,0,3.3,906,808.61,1
+COM_1003,Commercial,75,K50.90_Crohns,Pulmonology,Tier_5_Specialty,2,5.5,1214,616.74,0
+COM_1004,Commercial,55,K50.90_Crohns,Pulmonology,Tier_3_Preferred,3,4.4,973,711.14,1
+COM_1005,Commercial,67,L20.9_Atopic_Dermatitis,Pulmonology,Tier_3_Preferred,1,4.8,237,109.63,1
+COM_1006,Commercial,71,J45.50_Severe_Asthma,Rheumatology,Tier_4_NonPreferred,3,8.7,785,525.56,0
+COM_1007,Commercial,32,K50.90_Crohns,Rheumatology,Tier_3_Preferred,3,4.8,400,494.69,1
+MED_1000,Medicare_PartD,86,J45.50_Severe_Asthma,Dermatology,Tier_5_Specialty,1,9.7,1079,72.67,1
+MED_1001,Medicare_PartD,85,L20.9_Atopic_Dermatitis,Primary_Care,Tier_4_NonPreferred,3,7.2,808,708.79,1
+MED_1002,Medicare_PartD,84,L20.9_Atopic_Dermatitis,Primary_Care,Tier_4_NonPreferred,1,9.6,1058,321.65,0
+MED_1003,Medicare_PartD,85,K50.90_Crohns,Pulmonology,Tier_3_Preferred,3,4.5,1323,93.41,1
+MED_1004,Medicare_PartD,66,K50.90_Crohns,Primary_Care,Tier_5_Specialty,1,9.1,813,911.58,1
+MED_1005,Medicare_PartD,84,M05.79_Rheumatoid_Arthritis,Dermatology,Tier_4_NonPreferred,2,3.4,367,635.2,1
+MED_1006,Medicare_PartD,87,M05.79_Rheumatoid_Arthritis,Pulmonology,Tier_3_Preferred,1,7.2,805,446.6,1
